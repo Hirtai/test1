@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <title>Home</title>
+</head>
+<body>
+    <header>
+        <a href="#weatherbox">Home</a>
+        <a href="#Information">Info</a>
+        <a href="#Contact">Contact</a>
+        <a href="#" onclick="logout()">Logout</a>
+        <p id="nameofcurrentuser"></p>
+    </header>
+    <div class="weatherbox" id="weatherbox">
+        <h1 class="cityname">Tbilisi</h1>
+        <p id="temp"></p>
+        <p id="desc"></p>
+    </div>
+    <div class="Information" id="Information">
+        <h1>Information</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus sint nulla sapiente eligendi fuga. Sapiente inventore possimus unde quae expedita cupiditate alias, officia veniam placeat aut saepe illum aspernatur eum.</p>
+    </div>
+    <div class="Contact" id="Contact">
+        <h1>Contact Us</h1>
+        <textarea class="contactusInput" placeholder="Write your message here..."></textarea>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
